@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(flutter --version)",
+      "Bash(flutter devices *)",
+      "Bash(adb -s emulator-5554 emu kill)",
+      "Bash(adb devices *)",
+      "PowerShell($adb = Get-ChildItem -Path \"$env:LOCALAPPDATA\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe\" -ErrorAction SilentlyContinue; if \\($adb\\) { $adb.FullName } else { \"not found in LOCALAPPDATA\" })",
+      "PowerShell($adb = \"$env:LOCALAPPDATA\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe\"; & $adb -s emulator-5554 emu kill; Start-Sleep -Seconds 3; & $adb devices)",
+      "Bash(flutter clean *)",
+      "Bash(flutter --version)",
+      "Bash(flutter emulators *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter run *)",
+      "Bash(tee flutter_run.log)",
+      "Bash(adb kill-server *)",
+      "Bash(adb start-server *)",
+      "Bash(flutter doctor *)"
+    ]
+  }
+}

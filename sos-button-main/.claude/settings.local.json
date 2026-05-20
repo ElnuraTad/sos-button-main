@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(where adb *)",
+      "Bash(flutter doctor *)",
+      "Read(//c/Users/ulukb/Documents/**)",
+      "Bash(flutter create *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter build *)",
+      "WebSearch",
+      "Bash(claude --version)",
+      "Bash(magick --version)",
+      "Bash(pip install *)",
+      "Bash(python tools/gen_siren.py)"
+    ]
+  }
+}
